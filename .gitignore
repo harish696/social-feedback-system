@@ -1,0 +1,69 @@
+# ==========================================
+# Build and IDE files
+# ==========================================
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.class
+*.log
+
+# ==========================================
+# OS-specific files
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Environment & Configuration
+# ==========================================
+# Don't commit environment variables or secrets
+.env
+.env.*
+*.env
+*.properties.local
+application-local.properties
+application-secrets.properties
+application-test.properties
+
+# If using YAML for sensitive config
+application-local.yml
+application-secrets.yml
+application-test.yml
+
+# ==========================================
+# Security / Credentials
+# ==========================================
+# Never commit secrets or credentials
+**/facebook-credentials.json
+**/secrets.json
+**/keys/
+**/certs/
+**/private/
+**/config/.env
+
+# ==========================================
+# Node or frontend (if Angular/React included)
+# ==========================================
+/frontend/node_modules/
+/frontend/dist/
+npm-debug.log
+yarn-error.log
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+/logs/
+/spring.log
+
+# ==========================================
+# Temporary files
+# ==========================================
+*.tmp
+*.bak
+*.swp
+*.swo
